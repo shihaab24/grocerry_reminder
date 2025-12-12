@@ -111,7 +111,7 @@ const GroceryList = () => {
                 <div>
                   <h3 className="font-medium text-gray-900">{item.name}</h3>
                   <p className="text-sm text-gray-500">
-                    {item.quantity} {item.unit} • {item.category} • Last bought: {formatDate(item.lastPurchased)}
+                    {item.quantity} {item.unit} â¢ {item.category} â¢ Last bought: {formatDate(item.lastPurchased)}
                   </p>
                 </div>
               </div>
